@@ -25,13 +25,13 @@
 | [**insee-time-series-forecasting**](https://github.com/Samy023-Data/insee-time-series-forecasting) | **Séries Temporelles** · statsmodels, SARIMA, Holt-Winters, CI | **289 mois INSEE** (1999–2023) · Prévision 24 mois : **Log-SARIMA MAPE = 8,30 %** vs Holt-Winters 9,15 % |
 | [**france-weather-events-shiny**](https://github.com/Samy023-Data/france-weather-events-shiny) | **App Web & SIG** · R Shiny, Leaflet, Audit Python, CI | **7 916 événements météo extrêmes** (2016–2022) · **96 départements** · Carte interactive & statistiques |
 | [**geomarketing-implantation-action**](https://github.com/Samy023-Data/geomarketing-implantation-action) | **Géomarketing** · INSEE IRIS, Scoring multi-critères, Python | **8 833 zones IRIS** · **21 départements** · **4 339 zones prioritaires** (Score 8–9/9) |
-| [**mnist-dimension-reduction**](https://github.com/Samy023-Data/mnist-dimension-reduction) | **Manifold Learning** · PCA, t-SNE, UMAP, scikit-learn | **1 797 images** (64 dims → 2D) · Silhouette : **UMAP 0,625** > **t-SNE 0,555** > **PCA 0,105** |
+| [**mnist-dimension-reduction**](https://github.com/Samy023-Data/mnist-dimension-reduction) | **Deep Learning & Manifold** · Deep Autoencoder (Adam), PCA, t-SNE, UMAP, CI | **6 métriques** · Autoencoder **−47,6 % MSE** & **90,1 % k-NN** vs PCA (63,2 %) · **t-SNE/UMAP 98,9 %** |
 
 ---
 
 ## Autres réalisations & fondamentaux
 
-- [**dc-vs-marvel-boxoffice-analysis**](https://github.com/Samy023-Data/dc-vs-marvel-boxoffice-analysis) — Analyse comparative de **113 films** (1978–2024) en Python & Wolfram Mathematica (**66,7 %** rentables Marvel vs **43,9 %** DC).
+- [**dc-vs-marvel-boxoffice-analysis**](https://github.com/Samy023-Data/dc-vs-marvel-boxoffice-analysis) — Inférence statistique (effet MCU `p<0,0001`, *Superhero Fatigue* `p=0,0037`) + modèle ML *Break-Even* (**ROC-AUC 0,865**) + simulateur Streamlit & CI.
 - [**acp-from-scratch-numpy**](https://github.com/Samy023-Data/acp-from-scratch-numpy) — ACP implémentée intégralement en NumPy pur (**91,6 %** d'inertie sur PC1+PC2, 30 stations climatiques).
 - [**student-mobility-survey-r**](https://github.com/Samy023-Data/student-mobility-survey-r) — Enquête statistique R Markdown (`n = 83`, IC 95 %, $\chi^2$/Fisher, V de Cramér).
 - [**lol-toplane-counterpick-cli**](https://github.com/Samy023-Data/lol-toplane-counterpick-cli) — Outil CLI Python pur (0 dépendance, testé) sur **320 match-ups** Top Lane.
