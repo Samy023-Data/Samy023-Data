@@ -15,13 +15,12 @@
 
 ---
 
-## Projets phares (7)
+## Projets phares
 
 | Projet | Domaine & Stack | Chiffres clés vérifiés |
 |---|---|---|
 | [**companies-house-bigdata-pipeline**](https://github.com/Samy023-Data/companies-house-bigdata-pipeline) | **Data Engineering & Lakehouse** · PySpark, Kafka, Airflow, MySQL, Data Catalogue, FastAPI, Streamlit, Docker, CI | POC d'optimisation Big Data · **5 tables Gold** + quarantaine · **99,2 %** DQ · Pilotage **1 clic** & lignage |
 | [**us-buildings-energy-ml**](https://github.com/Samy023-Data/us-buildings-energy-ml) | **Machine Learning & Serving** · LightGBM, scikit-learn, SHAP, FastAPI, Streamlit, Docker, CI | WiDS Datathon · **ROC-AUC 0,877** / **R² 0,716** · **SHAP** global & local · Simulateur What-If (**−42,6 %** EUI) |
-| [**paris-traffic-analysis**](https://github.com/Samy023-Data/paris-traffic-analysis) | **Data Analytics** · Open Data Paris, Pandas, Matplotlib | **109 100 relevés horaires** (6 mois) · Détection d'anomalies & doublons · Diagramme fondamental (seuil critique **25–30 %**) |
 | [**insee-time-series-forecasting**](https://github.com/Samy023-Data/insee-time-series-forecasting) | **Séries Temporelles** · statsmodels, SARIMA, Holt-Winters, CI | **289 mois INSEE** (1999–2023) · Prévision 24 mois : **Log-SARIMA MAPE = 8,30 %** vs Holt-Winters 9,15 % |
 | [**france-weather-events-shiny**](https://github.com/Samy023-Data/france-weather-events-shiny) | **App Web & SIG** · R Shiny, Leaflet, Audit Python, CI | **7 916 événements météo extrêmes** (2016–2022) · **96 départements** · Carte interactive & statistiques |
 | [**geomarketing-implantation-action**](https://github.com/Samy023-Data/geomarketing-implantation-action) | **Géomarketing** · INSEE IRIS, Scoring multi-critères, Python | **8 833 zones IRIS** · **21 départements** · **4 339 zones prioritaires** (Score 8–9/9) |
