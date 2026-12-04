@@ -34,5 +34,5 @@
 - [**dc-vs-marvel-boxoffice-analysis**](https://github.com/Samy023-Data/dc-vs-marvel-boxoffice-analysis) — Inférence statistique (effet MCU `p<0,0001`, *Superhero Fatigue* `p=0,0037`) + modèle ML *Break-Even* (**ROC-AUC 0,865**) + simulateur Streamlit & CI.
 - [**acp-from-scratch-numpy**](https://github.com/Samy023-Data/acp-from-scratch-numpy) — ACP implémentée intégralement en NumPy pur (**91,6 %** d'inertie sur PC1+PC2, 30 stations climatiques).
 - [**student-mobility-survey-r**](https://github.com/Samy023-Data/student-mobility-survey-r) — Enquête statistique R Markdown (`n = 83`, IC 95 %, $\chi^2$/Fisher, V de Cramér).
-- [**lol-toplane-counterpick-cli**](https://github.com/Samy023-Data/lol-toplane-counterpick-cli) — Outil CLI Python pur (0 dépendance, testé) sur **320 match-ups** Top Lane.
+- [**lol-toplane-counterpick-cli**](https://github.com/Samy023-Data/lol-toplane-counterpick-cli) — **LoL Draft Intelligence Suite** : 30 modules Python 3 pur (Théorie des jeux/Nash, ALS/Bandits, PageRank, Causal/Bayésien, NLP/SHAP, API OpenAPI, Dashboard HTML) · **37 tests & CI**.
 - [**r-intro-statistiques-probabilites**](https://github.com/Samy023-Data/r-intro-statistiques-probabilites) — Fondamentaux R Markdown : probabilités (Binomiale, Poisson, $\chi^2$, Normale) et inférence.
